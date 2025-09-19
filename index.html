@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sélection Géographique</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Sélectionnez votre emplacement</h1>
+
+      <div class="select-group">
+        <label for="provinceSelect">Province :</label>
+        <select id="provinceSelect">
+          <option value="">-- Sélectionnez une province --</option>
+        </select>
+      </div>
+
+      <div class="select-group" id="communeGroup" style="display: none">
+        <label for="communeSelect">Commune :</label>
+        <select id="communeSelect">
+          <option value="">-- Sélectionnez une commune --</option>
+        </select>
+      </div>
+
+      <div class="select-group" id="zoneGroup" style="display: none">
+        <label for="zoneSelect">Zone :</label>
+        <select id="zoneSelect">
+          <option value="">-- Sélectionnez une zone --</option>
+        </select>
+      </div>
+
+      <div class="select-group" id="collineGroup" style="display: none">
+        <label for="collineSelect">Colline :</label>
+        <select id="collineSelect">
+          <option value="">-- Sélectionnez une colline --</option>
+        </select>
+      </div>
+
+      <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
